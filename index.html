@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vellora Café</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a href="#topo" class="marca">Vellora Café</a>
+<nav id="abas"></nav>
+<button id="som" class="leve">Música: ligar</button>
+<button id="abrir" class="botao">Carrinho (<span id="qtd">0</span>)</button>
+</header>
+<section id="topo" class="capa"><img src="img/logo.jpeg" alt="Vellora Café, mais que café, uma experiência"></section>
+<main id="cardapio"></main>
+<section class="historia"><details><summary>Nossa história</summary>
+<p>A Vellora nasceu da amizade de três pessoas. André Alexandrino sonhava com um balcão onde ninguém tivesse pressa. Joyce Iane trouxe as receitas e o cuidado com cada doce. Yasmin Gabrielly desenhou o ambiente e o jeito de receber. Juntos, fizeram do café uma experiência.</p>
+</details></section>
+<aside id="carrinho" hidden>
+<button id="fechar" class="leve">Fechar</button>
+<h2>Seu carrinho</h2>
+<div id="itens"></div>
+<label>Cupom <input id="cupom" placeholder="Digite o código"></label>
+<button id="aplicar" class="leve">Aplicar cupom</button>
+<p id="total"></p>
+<form id="pedido">
+<h3>Entrega</h3>
+<input name="nome" placeholder="Nome completo" required>
+<input name="telefone" placeholder="Telefone" required>
+<input name="cpf" placeholder="CPF (11 números)" pattern="\d{3}\.?\d{3}\.?\d{3}-?\d{2}" required>
+<input name="endereco" placeholder="Rua, número, bairro e cidade" required>
+<h3>Pagamento</h3>
+<label><input type="radio" name="pagamento" value="À vista" required> À vista</label>
+<label><input type="radio" name="pagamento" value="Pix"> Pix</label>
+<label><input type="radio" name="pagamento" value="Cartão"> Cartão</label>
+<small>Projeto escolar: pagamento simulado. Use dados fictícios.</small>
+<button class="botao final">Finalizar compra</button>
+<p id="aviso" role="status"></p>
+</form>
+</aside>
+<footer>
+<p>Vellora Café. CNPJ 00.000.000/0001-00 (fictício)</p>
+<p>(87) 90000-0000 | contato@velloracafe.example</p>
+<p>Integrantes: André Alexandrino, Joyce Iane e Yasmin Gabrielly. Professora: Sueide Alves.</p>
+</footer>
+<audio id="musica" src="audio/musica.mp3" loop preload="auto"></audio>
+<script src="app.js"></script>
+</body>
+</html>
