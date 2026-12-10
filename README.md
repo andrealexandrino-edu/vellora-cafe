@@ -2,7 +2,7 @@
 Loja virtual (HTML, CSS, JS, PHP, Supabase, Vercel).
 Integrantes: André Alexandrino, Joyce Iane, Yasmin Gabrielly. Professora: Sueide Alves.
 
-## Acesso do administrador (painel chega na parte 2)
+## Acesso do administrador (acesse /admin.html)
 - Usuário: `admin`
 - Senha: `Vellora@2026`
 

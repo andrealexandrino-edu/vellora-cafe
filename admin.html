@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Área restrita | Vellora Café</title>
+<link rel="stylesheet" href="style.css">
+<style>main section{background:var(--cartao);border-radius:12px;padding:16px;margin:12px 0}nav{order:0;width:auto}input:not([type=radio]){max-width:260px;display:block}small{display:block}</style>
+</head>
+<body>
+<header><a href="index.html" class="marca">Vellora ADM</a>
+<nav id="menu" hidden>
+<button class="leve" data-aba="pedidos">Pedidos</button><button class="leve" data-aba="arquivados">Arquivados</button><button class="leve" data-aba="clientes">Clientes</button><button class="leve" data-aba="estoque">Estoque e compras</button><button class="leve" data-aba="financas">Lucro e despesas</button>
+</nav></header>
+<main>
+<p id="msg" role="status"></p>
+<form id="login"><h2>Entrar</h2><input name="usuario" placeholder="Usuário" required><input name="senha" type="password" placeholder="Senha" required><button class="botao">Entrar</button></form>
+<div id="painel"></div>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
